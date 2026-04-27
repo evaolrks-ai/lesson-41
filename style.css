@@ -1,0 +1,109 @@
+body {
+             font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f3f3;
+        }
+.backdrop {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 100;
+            transition: all 0.3s ease;
+        }
+
+        .backdrop.is-hidden {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        .modal {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            min-width: 900px;
+            min-height: 200px;
+            padding: 24px;
+            background-color: #f2f2f2;
+            border-radius: 8px;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.2);
+            color: rgb(0, 0, 0);
+           
+        }
+
+        .position {
+            align-items: center;
+             display: grid;
+            grid-template-columns: repeat(3, 1fr); 
+           gap: 20px;
+        }
+
+.qwe {
+padding: 10px 20px;
+border: none;
+background-color: rgb(66, 65, 65);
+cursor: pointer;
+border-radius: 6px;
+transition: all 0.25s ease;
+color: #f2f2f2;
+
+}
+.qwe:hover {
+background-color: #6c6c6c;
+transform: translateY(-2px);
+box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.qwe:active {
+transform: translateY(0);
+}
+nav ul {
+list-style: none;
+display: flex;
+gap: 15px;
+justify-content: space-between;
+cursor: pointer;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+}
+a:hover {
+    color: #6d6d6d;
+}
+
+
+
+.modal-cards{
+display: flex;
+gap: 20px;
+}
+.card {
+  width: 300px;
+  border: 1px solid #ccc;
+  padding: 16px;
+border-radius: 9px;
+transition: all 0.25s ease;
+text-align: center;
+border: none;
+box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+ .card:hover {
+transform: translateY(-2px);
+box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+.cards{
+margin-top: 30px;
+    align-items: center;
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 20px;
+}
